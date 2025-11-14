@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>wscube tech — Home</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<main class="container">
+<section class="hero">
+<h2>Welcome to wscube tech</h2>
+<p>We build simple, effective websites and apps that help your business grow. Explore our services or get in touch.</p>
+<p><a href="book.html" class="btn">Book a Consultation</a></p>
+</section>
+
+
+<section class="features">
+<article>
+<h3>Web Development</h3>
+<p>Modern, responsive websites using latest best practices.</p>
+</article>
+<article>
+<h3>Design</h3>
+<p>Clean UI/UX design focused on conversions and usability.</p>
+</article>
+<article>
+<h3>Support</h3>
+<p>Reliable ongoing maintenance &amp; support for your projects.</p>
+</article>
+</section>
+</main>
+
+
+
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
+
+{% endblock %}

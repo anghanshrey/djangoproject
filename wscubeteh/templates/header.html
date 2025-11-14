@@ -1,0 +1,16 @@
+{% load static %}
+
+<header class="site-header">
+    <div class="container">
+    <h1 class="brand">wscube tech</h1>
+    <nav class="main-nav">
+        <ul>
+            <li class="{% if request.path == '/' %} active {% endif %}"><a  href="/static/index.html">Home</a></li>
+            <li class="{% if request.path == '/about/'  %}"active{% endif %}><a href="/static/about.html">About</a></li>
+            <li><a href="/static/services.html">Services</a></li>
+            <li><a href="/static/contact.html">Contact</a></li>
+            <li><a href="/static/book.html" class="btn">Book Now</a></li>
+        </ul>
+    </nav>
+    </div>
+</header>

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>wscube tech — Book Now</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="site-header">
+<div class="container">
+<h1 class="brand">wscube tech</h1>
+<nav class="main-nav">
+<a href="/static/index.html">Home</a>
+<a href="/static/about.html">About</a>
+<a href="/static/services.html">Services</a>
+<a href="/static/contact.html">Contact</a>
+<a href="/static/book.html" class="btn">Book Now</a>
+</nav>
+</div>
+</header>
+
+
+<main class="container">
+<h2>Book a Consultation</h2>
+<p>Choose a date and time for a short (30 min) call to discuss your project. This demo page does not connect to a calendar — it's a simple static form.</p>
+
+
+<form class="book-form" action="#" method="post" onsubmit="alert('Booking requested (demo)'); return false;">
+<label>Your name<br><input type="text" name="name" required></label>
+<label>Email<br><input type="email" name="email" required></label>
+<label>Date<br><input type="date" name="date" required></label>
+<label>Time<br><input type="time" name="time" required></label>
+<button type="submit" class="btn">Request Booking</button>
+</form>
+</main>
+
+
+<footer class="site-footer">
+<div class="container">
+<p>&copy; <span id="year5"></span> wscube tech — All rights reserved.</p>
+</div>
+</footer>
+
+
+<script>document.getElementById('year5').textContent = new Date().getFullYear();</script>
+</body>
+</html>

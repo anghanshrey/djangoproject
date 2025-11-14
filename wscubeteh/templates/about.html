@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>wscube tech — About</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="site-header">
+<div class="container">
+<h1 class="brand">wscube tech</h1>
+<nav class="main-nav">
+<a href="/static/index.html">Home</a>
+<a href="/static/about.html">About</a>
+<a href="/static/services.html">Services</a>
+<a href="/static/contact.html">Contact</a>
+<a href="/static/book.html" class="btn">Book Now</a>
+</nav>
+</div>
+</header>
+
+
+<main class="container">
+<h2>About Us</h2>
+<p>wscube tech is a small team passionate about building practical web solutions. We focus on clarity, performance and a friendly client experience.</p>
+
+
+<h3>Our mission</h3>
+<p>Deliver simple, maintainable websites and digital products that help small businesses succeed online.</p>
+
+
+<h3>Team</h3>
+<p>Developers, designers and project managers working together to deliver results.</p>
+</main>
+
+
+<footer class="site-footer">
+<div class="container">
+<p>&copy; <span id="year2"></span> wscube tech — All rights reserved.</p>
+</div>
+</footer>
+
+
+<script>document.getElementById('year2').textContent = new Date().getFullYear();</script>
+</body>
+</html>
+
+{% endblock %}

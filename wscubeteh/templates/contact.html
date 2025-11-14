@@ -1,0 +1,29 @@
+{% extends 'base.html' %}
+    {% block content %}
+
+
+<main class="container">
+<h2>Contact Us</h2>
+<p>If you have questions, send us a message using the form below or email at <a href="mailto:hello@wscubetech.example">hello@wscubetech.example</a>.</p>
+
+
+<form class="contact-form" action="#" method="post" onsubmit="alert('Form submitted (demo)'); return false;">
+<label>Name<br><input type="text" name="name" required></label>
+<label>Email<br><input type="email" name="email" required></label>
+<label>Message<br><textarea name="message" rows="5" required></textarea></label>
+<button type="submit" class="btn">Send Message</button>
+</form>
+</main>
+
+
+<footer class="site-footer">
+<div class="container">
+<p>&copy; <span id="year4"></span> wscube tech — All rights reserved.</p>
+</div>
+</footer>
+
+
+<script>document.getElementById('year4').textContent = new Date().getFullYear();</script>
+</body>
+
+{% endblock %}
